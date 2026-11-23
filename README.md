@@ -1,6 +1,8 @@
 # PhysBench
 A large-scale training and benchmarking framework for rPPG.
 
+**Status (2026-11-23):** The code is being organized.
+
 Full release coming soon.
 
 ## What's new? 
